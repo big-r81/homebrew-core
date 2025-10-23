@@ -1,17 +1,17 @@
 class Opencode < Formula
   desc "AI coding agent, built for the terminal"
   homepage "https://opencode.ai"
-  url "https://registry.npmjs.org/opencode-ai/-/opencode-ai-0.15.7.tgz"
-  sha256 "652d0550cd662c1770283c9b9e93ab4c01cd9895d8bcc9b7b4533f9da4ade241"
+  url "https://registry.npmjs.org/opencode-ai/-/opencode-ai-0.15.13.tgz"
+  sha256 "da5565a104c0c00d38f4fb160d2da1a0043f86c7864d9ad5d2d44cddae01b818"
   license "MIT"
 
   bottle do
-    sha256                               arm64_tahoe:   "d41911f35f00fc70e26a698d40e7ccbd006c130ee668faffc5dabed044656617"
-    sha256                               arm64_sequoia: "d41911f35f00fc70e26a698d40e7ccbd006c130ee668faffc5dabed044656617"
-    sha256                               arm64_sonoma:  "d41911f35f00fc70e26a698d40e7ccbd006c130ee668faffc5dabed044656617"
-    sha256 cellar: :any_skip_relocation, sonoma:        "d501ce435e43265120fc73fffb05a1e4affc670f6e7db1d84b199e7393e1c32f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "157cdc2f0d15828abe97bf1339d6f8dd414064ae340a107043de6419768b70d0"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "fe90e3de58b07551ad4be40ad7ac0746be2a345a10fc7167c860f1bcb91a63b5"
+    sha256                               arm64_tahoe:   "0dc973ac4d6ac38aec2e2d50eaa3e6c3f07f06869713e2e3481acc13ab4f0043"
+    sha256                               arm64_sequoia: "0dc973ac4d6ac38aec2e2d50eaa3e6c3f07f06869713e2e3481acc13ab4f0043"
+    sha256                               arm64_sonoma:  "0dc973ac4d6ac38aec2e2d50eaa3e6c3f07f06869713e2e3481acc13ab4f0043"
+    sha256 cellar: :any_skip_relocation, sonoma:        "acc7370920d52155c5ae0510a19d0d77a8960d21fb374aced1bd11e1eb6eca01"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "8faf1abab5a5fdbb1f2dc7b1da0415a6bad551f0209155298d87c3f5da927c61"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "4f5ee873fd754db50fa136e12e454a8d0aa021c552ac4b89562ad740a3f6dda0"
   end
 
   depends_on "node"

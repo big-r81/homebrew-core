@@ -6,7 +6,7 @@
     "exclude_packages": ["numpy"]
   },
   "aider": {
-    "exclude_packages": ["certifi"]
+    "exclude_packages": ["certifi", "pillow"]
   },
   "aiven-client": {
     "exclude_packages": ["certifi"]
@@ -90,7 +90,7 @@
     "exclude_packages": ["certifi", "pillow"]
   },
   "aws-sam-cli": {
-    "exclude_packages": ["certifi", "cryptography"]
+    "exclude_packages": ["certifi", "cryptography", "pydantic-core", "rpds-py"]
   },
   "aws-sso-util": {
     "exclude_packages": ["certifi"]
@@ -197,7 +197,8 @@
     "exclude_packages": ["pycparser"]
   },
   "charm-tools": {
-    "exclude_packages": ["certifi", "cryptography"]
+    "exclude_packages": ["cheetah3", "certifi", "cryptography"],
+    "extra_packages": ["ct3"]
   },
   "charmcraft": {
     "extra_packages": ["jeepney", "secretstorage"],
@@ -364,8 +365,7 @@
   },
   "fdroidserver": {
     "package_name": "fdroidserver[optional]",
-    "exclude_packages": ["certifi", "cryptography", "numpy", "pillow", "puremagic"],
-    "extra_packages": ["androguard<4", "python-magic"]
+    "exclude_packages": ["certifi", "cryptography", "frida", "numpy", "pillow", "puremagic"]
   },
   "fiona": {
     "exclude_packages": ["certifi"]
@@ -508,6 +508,9 @@
   "img2pdf": {
     "exclude_packages": ["pillow"]
   },
+  "imgp": {
+    "exclude_packages": ["pillow"]
+  },
   "instaloader": {
     "exclude_packages": ["certifi"]
   },
@@ -526,7 +529,7 @@
   },
   "jinja2-cli": "jinja2-cli[yaml,toml,xml]",
   "jiratui": {
-    "exclude_packages": ["certifi", "cryptography"]
+    "exclude_packages": ["certifi", "cryptography", "pillow"]
   },
   "jrnl": {
     "exclude_packages": ["cryptography"]
@@ -601,7 +604,7 @@
     "exclude_packages": ["pillow", "numpy", "scipy"]
   },
   "mapproxy": {
-    "exclude_packages": ["certifi", "numpy", "pillow"],
+    "exclude_packages": ["certifi", "numpy", "pillow", "rpds-py"],
     "extra_packages": ["pyproj"]
   },
   "mat2": {
@@ -628,7 +631,7 @@
     "extra_packages": ["mako", "packaging", "ply", "pyyaml"]
   },
   "meta-package-manager": {
-    "exclude_packages": ["certifi"]
+    "exclude_packages": ["certifi", "rpds-py"]
   },
   "mk": {
     "exclude_packages": ["certifi"]
@@ -720,7 +723,7 @@
     "exclude_packages": ["certifi", "cffi", "cryptography", "pillow", "pycparser", "rpds-py"]
   },
   "otterdog": {
-    "exclude_packages": ["certifi", "cryptography"]
+    "exclude_packages": ["certifi", "cryptography", "rpds-py"]
   },
   "parliament": {
     "extra_packages": ["setuptools"]
@@ -921,7 +924,7 @@
     "exclude_packages": ["numpy"]
   },
   "scoutsuite": {
-    "exclude_packages": ["certifi", "cryptography"]
+    "exclude_packages": ["certifi", "cryptography", "pydantic-core"]
   },
   "scrapy": {
     "exclude_packages": ["certifi", "cryptography"]
@@ -1009,7 +1012,8 @@
     "exclude_packages": ["pygit2"]
   },
   "theharvester": {
-    "exclude_packages": ["cffi", "certifi"]
+    "exclude_packages": ["cffi", "certifi", "pydantic-core"],
+    "extra_packages": ["greenlet", "pyee"]
   },
   "tmt": {
     "exclude_packages": ["certifi"]
@@ -1065,7 +1069,7 @@
     "extra_packages": ["requests"]
   },
   "vunnel": {
-    "exclude_packages": ["certifi"]
+    "exclude_packages": ["certifi", "rpds-py"]
   },
   "watson": {
     "exclude_packages": ["certifi"]

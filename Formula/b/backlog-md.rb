@@ -1,17 +1,17 @@
 class BacklogMd < Formula
   desc "Markdown‑native Task Manager & Kanban visualizer for any Git repository"
   homepage "https://github.com/MrLesk/Backlog.md"
-  url "https://registry.npmjs.org/backlog.md/-/backlog.md-1.16.5.tgz"
-  sha256 "8a8631e44db3277259a3a6bfb939574e63d388c820220dfe4969eb2b0ed48fc9"
+  url "https://registry.npmjs.org/backlog.md/-/backlog.md-1.17.4.tgz"
+  sha256 "31dec50c2e39073283e34bcc49e7ec209383e277df2094fc2e5e40ba96402a18"
   license "MIT"
 
   bottle do
-    sha256                               arm64_tahoe:   "ab3327d5cdb15d854d0a9fb6837deec0e56246d15b36436ae4ac0f26f4c45e5d"
-    sha256                               arm64_sequoia: "ab3327d5cdb15d854d0a9fb6837deec0e56246d15b36436ae4ac0f26f4c45e5d"
-    sha256                               arm64_sonoma:  "ab3327d5cdb15d854d0a9fb6837deec0e56246d15b36436ae4ac0f26f4c45e5d"
-    sha256 cellar: :any_skip_relocation, sonoma:        "32ce7cf0215fd98b3251273b59c7022cf0e932774b28ae764f970dbff742c042"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "177e868c18acba6095bbc9fd588645fe0ab1f07b829e576cc3e4d5eab45cc642"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "36368046acd0afff5fee36a9bd6b03f1fc6e58a958908a8c56ad7b5ba8626325"
+    sha256                               arm64_tahoe:   "10a090d7a19c3db2e3017ba88d37729ce7215b5a76179b1c32dcc36b2eaabbe4"
+    sha256                               arm64_sequoia: "10a090d7a19c3db2e3017ba88d37729ce7215b5a76179b1c32dcc36b2eaabbe4"
+    sha256                               arm64_sonoma:  "10a090d7a19c3db2e3017ba88d37729ce7215b5a76179b1c32dcc36b2eaabbe4"
+    sha256 cellar: :any_skip_relocation, sonoma:        "c33028d8b649e168abc543f24390ad8dbd0f0641957f13d461b3188bca1c71f9"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "d04df2e8557dae4a00259e30b6259c8db1fcd0b2fa31ca38e2b3c33bfb9d23e7"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "c1aace2f3862268ab7428221feb8308d8b2288573bb20f20edf89e019fbbf658"
   end
 
   depends_on "node"

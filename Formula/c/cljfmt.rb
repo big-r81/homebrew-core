@@ -1,17 +1,17 @@
 class Cljfmt < Formula
   desc "Formatting Clojure code"
   homepage "https://github.com/weavejester/cljfmt"
-  url "https://github.com/weavejester/cljfmt/archive/refs/tags/0.14.0.tar.gz"
-  sha256 "a367992b9a9e0ad3eb1386af441a8a0739841c9946082acc288ab392109d5d6c"
+  url "https://github.com/weavejester/cljfmt/archive/refs/tags/0.15.2.tar.gz"
+  sha256 "6512a9c4e6399b1a21bbcadb1c001599cc00fc0d4b5c28edd19110e8a9c15343"
   license "EPL-1.0"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "321e2ae797fc2aa9693dac91bc4c754bc1d10e813d14926dfde8f9e0e870ec6b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "f30e91b6a283c543a50ba81217c0d0ec78c25e105f3c66926f411ced97f38e20"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "76c7c5da4da326ae40ba4dd620be71c6d311f91c540857a81cf66c3537ac5f42"
-    sha256 cellar: :any_skip_relocation, sonoma:        "6a6b6c8df15910627fa32fd8b81481a320fa33ceef93fb9d98cd70ea1026bd7d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "e08439ce8055140a5216284ef4cb208c4f0b1c306007e8a0023d18fff316b994"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "420ee07ddfdd0538daf17c92ab3d51af0d2ddeaf2a63fdad9a1b62bf6115d0f0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "15706165e4c5540160750ff74fda9b790f10dca3a0c4860c1142b66a144a5018"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "ecc10296a422d52e028d13645bca3ab88a9ac2738e17da9c95f9c2123b9a6525"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "f85796c8793e70658329c0f81bd9db2e6ba259abbc8098d1e2366e8d0de18a85"
+    sha256 cellar: :any_skip_relocation, sonoma:        "1a16bb0c9e7a467c664a12ff594c22706d94f4534e1b719740606e9ebe5eee6d"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "25a78fbcedc1d9899bf82cbdc736d90c3f266e479705e16691c966a23d3dcea3"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "2cc29da88bead5fe30754a9f8306cfbc6475e19a47922af8c5e79275fa42df5f"
   end
 
   depends_on "leiningen" => :build

@@ -1,8 +1,8 @@
 class Foundry < Formula
   desc "Blazing fast, portable and modular toolkit for Ethereum application development"
   homepage "https://github.com/foundry-rs/foundry"
-  url "https://github.com/foundry-rs/foundry/archive/refs/tags/v1.4.1.tar.gz"
-  sha256 "d1a3ba59faadf78f77f0ec671e70434b1b237ac62e906be34747b640a209c953"
+  url "https://github.com/foundry-rs/foundry/archive/refs/tags/v1.4.3.tar.gz"
+  sha256 "7fad8a7fb2e896ed5cb7345c66ea316344ed8f08a278d01780fe6734e1b0d9f2"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/foundry-rs/foundry.git", branch: "master"
 
@@ -12,12 +12,12 @@ class Foundry < Formula
   end
 
   bottle do
-    sha256 cellar: :any,                 arm64_tahoe:   "a6fd85882d3cc1329e9947e84c06da8990e7ad4ce110c8e19c05a9ebce8d4352"
-    sha256 cellar: :any,                 arm64_sequoia: "ed021799077a146d55813a70d3d88a1353fe1d758419f6c5ab0c393214060d6e"
-    sha256 cellar: :any,                 arm64_sonoma:  "db30440c197ad149004bc96e13c1d4a89ceef73ecffd9cf4a7072d3b653206b4"
-    sha256 cellar: :any,                 sonoma:        "a8916d1a6ac1d1a625458715b168b8798e0e8b8078b7775b9b43862cbda9195f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "3b530d962aa8c06459eff6e7c442f854b2ace6bf3a04b368f700d259f60e5556"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "59365f0b635dda32953602e093e99c5acdaf1a8a788c7c542c21339a77a51e10"
+    sha256 cellar: :any,                 arm64_tahoe:   "dad6e6012f842e19984802df67e490fb62d32b8fd5dcdbe43d6511f7fce0e95d"
+    sha256 cellar: :any,                 arm64_sequoia: "e9bc80cc7ab2c647b245c1577c35845dd847d48ee69a591437270da27a59cb3e"
+    sha256 cellar: :any,                 arm64_sonoma:  "aa35a9d1a697e2d7d761baa88b52453977d998e8ed604fac142cc8d17746dd12"
+    sha256 cellar: :any,                 sonoma:        "dae38c5ce4e2397a3ec3f13f7b5a7409b7af9b72c0be9cf7f96553b6c4440cce"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "835ca45b024cdeeeb2db48cf319573255de605e3b28f5f565362fe57b2fab860"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "e86c972b648ad231a4a26930a546e0fbaf2dd9debf1def053328bb70ee3a6433"
   end
 
   depends_on "help2man" => :build

@@ -1,18 +1,18 @@
 class Uv < Formula
   desc "Extremely fast Python package installer and resolver, written in Rust"
   homepage "https://docs.astral.sh/uv/"
-  url "https://github.com/astral-sh/uv/archive/refs/tags/0.9.3.tar.gz"
-  sha256 "91399de338c2b32ff5b6625a2ede3c1a77158a8809e35bb91ceaafc4c77dcb1b"
+  url "https://github.com/astral-sh/uv/archive/refs/tags/0.9.5.tar.gz"
+  sha256 "9fd1dd030b37b51dcf79b582ea77a911eeb4015a00669bd3047d3b6adea37ba8"
   license any_of: ["Apache-2.0", "MIT"]
   head "https://github.com/astral-sh/uv.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "dfa02931b6478577e2a373572f176095ea712cd91af6eacf6b8bea48e11f2b09"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "8b7cf536bfdea0ad8e30dcbe98544870ea6abea13c56cb6e6b0609f545048548"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "ae127cb41aacde21f7718711926d16fbd1c4551b7ef03ab31c3f2ab39c3786a5"
-    sha256 cellar: :any_skip_relocation, sonoma:        "ef79b8ddbd87a42e2f9eb80858612c7f5707f36bd98f6b7649428aa4fdf6b4f5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "f07d93361e0fbf9f331baa8bd201b7a303eab5546d7506712de9c0ae3cf5f76e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "c6cc210b172088a1b94380e990809b3d4d4b3c0c656814742bfa30b6ed7cc397"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "d1318c2eb6f27660ffa860398202a706a670ee1a616938fad0bdefb831281c83"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "c5b64c72bac41ede0dc31652d27c068b075f67f36a150c07b504e3bd9f59f67c"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "ade0823b8f42609c635ab9523e89e677cd748659a9c339e3c4d7c08bcc162014"
+    sha256 cellar: :any_skip_relocation, sonoma:        "5986ae1117328505292e43fcb45ad72bcab0381a50f6563fa1ae959c43b74b50"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "d17a34429be5214f94ce1174ca144a384922cdd79060cf238b96d3c82ed893fd"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "92495216899144a6bca8a325f45042a3d07c0386fa17e093e09938270be0cbad"
   end
 
   depends_on "pkgconf" => :build

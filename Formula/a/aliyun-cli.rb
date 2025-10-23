@@ -2,8 +2,8 @@ class AliyunCli < Formula
   desc "Universal Command-Line Interface for Alibaba Cloud"
   homepage "https://github.com/aliyun/aliyun-cli"
   url "https://github.com/aliyun/aliyun-cli.git",
-      tag:      "v3.0.307",
-      revision: "a60633d3dfc233776e53a2ff2d0b28574d5ac576"
+      tag:      "v3.1.0",
+      revision: "dce73667482ade542460a7afab86c8822153b271"
   license "Apache-2.0"
   head "https://github.com/aliyun/aliyun-cli.git", branch: "master"
 
@@ -13,12 +13,12 @@ class AliyunCli < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "3b68af5d9c8650c8c22e61cc036b6aa6f618832fd984b78077c9cf25aef13d3b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "3b68af5d9c8650c8c22e61cc036b6aa6f618832fd984b78077c9cf25aef13d3b"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "3b68af5d9c8650c8c22e61cc036b6aa6f618832fd984b78077c9cf25aef13d3b"
-    sha256 cellar: :any_skip_relocation, sonoma:        "7cfddee963df458b7cab8da9854a0791cdac649ebefa19401c748af1bc4fe094"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "2c457645192cdf5a62c4db02538465c96d932b4bbf5d1a398d3421d53bc2bdbd"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "4b45d294324831205ecccbb7a2a12a912278fe0d8cca1266042a90bfbcfd8385"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "2243a0a35d87fe803974a68f756a289249c36a861c0936109b5667c5380070e3"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "2243a0a35d87fe803974a68f756a289249c36a861c0936109b5667c5380070e3"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "2243a0a35d87fe803974a68f756a289249c36a861c0936109b5667c5380070e3"
+    sha256 cellar: :any_skip_relocation, sonoma:        "6dd034adbcc3ba089786c782bfb2bf75574efa2cdde63d4258c0c3e873e2d033"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "3d356f0a8bf9185826011de270240956f238f5a1a7b8f338375c7ba60f49563a"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "835d183b8e8e7fa701c93ab2648428b4414c58c8846277c7cea7569e3cb97d2b"
   end
 
   depends_on "go" => :build

@@ -1,18 +1,18 @@
 class Pyrefly < Formula
   desc "Fast type checker and IDE for Python"
   homepage "https://pyrefly.org/"
-  url "https://github.com/facebook/pyrefly/archive/refs/tags/0.37.0.tar.gz"
-  sha256 "3a17af1d18fc4309a72a71a0779f895b4063cfe8b4d7f10095282ca95885877d"
+  url "https://github.com/facebook/pyrefly/archive/refs/tags/0.38.2.tar.gz"
+  sha256 "d8d3d4ee94174a6c4b2b0ee6d89668875e86bae14553a6ccaddcfc590f34e988"
   license "MIT"
   head "https://github.com/facebook/pyrefly.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "50950cca556e4d8bcdfab4f80cdea6a60841d4afb8f8dd0e0814248cfb285363"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "1e6f4c04e0c3d47e8f81b900c2dec7fe04bc52e1c5858f16f7ec1ef1e288af83"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "9474d2c4a04f27373e171108f2d02a77be7ac6a8754ac476cfb123a33c89f010"
-    sha256 cellar: :any_skip_relocation, sonoma:        "bd8d75707d63f7815b6d0d5a8d4c8bfd04b1447b688f32eac5911980c105df9a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "cc0952342142d7e2a049d88812b7f333aead6b6e6704dd1c82d27ed7c83e8ea4"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "14a7ac826b1c82e85d6440ef3fa47fb54501b8d324bf74e3748cde82ec77467e"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "6132b8aca941a6508cf75e39fe75df6a05e18e58ecc5fafae45f789882b58c73"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "d2c77b4d21948a4339d13503769644b23aacadb41b61647e0c35e45b79058e71"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "f2a3ecce4eaf850153330d43319f54c9a5dd77653b61fcd27222fe0b6b3d7134"
+    sha256 cellar: :any_skip_relocation, sonoma:        "422171c6412af2871b6db00984435a6d89804a093ab9db37a6184c869de81e83"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "0d727c9bf4fc8148dd497bf599e50955954d33cb0517500dd70149de445ea033"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "b09590f9e6824a746661c48db947938146cd41bfb09f6d021795bfa676332926"
   end
 
   depends_on "rust" => :build

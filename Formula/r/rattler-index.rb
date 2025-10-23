@@ -1,8 +1,8 @@
 class RattlerIndex < Formula
   desc "Index conda channels using rattler"
   homepage "https://github.com/conda/rattler"
-  url "https://github.com/conda/rattler/archive/refs/tags/rattler_index-v0.26.2.tar.gz"
-  sha256 "dab820229d448c079a098c0d1dae9608fa10b95ada246c9c792bf48b893b29ee"
+  url "https://github.com/conda/rattler/archive/refs/tags/rattler_index-v0.26.4.tar.gz"
+  sha256 "2925d3b68abcd6ad6a040672de7b2f08d9cb55ec15357516acf6cae14d218919"
   license "BSD-3-Clause"
   head "https://github.com/conda/rattler.git", branch: "main"
 
@@ -12,12 +12,12 @@ class RattlerIndex < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "94164c4ce999337830d8f5d18d26f19f34a9b927dd8fb2159ff8b2c1145d4edb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "3b617272383a28a1fb8b9d14f516fe4d206d3080810f393be0e774473cc6c437"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "6f42d96e2df067e52f1719a29e883b8b6eff9597b970fe29349c4e1e0c1a4105"
-    sha256 cellar: :any_skip_relocation, sonoma:        "431c26880dd60fed456c6a9210b5d7236513d9cc382377b2b2518d362b055fa6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "2e2084ab638f20a9b52712daba7d6b2e474e7fa02776392d464858caae335b05"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "1960f9326045023577cf3735909674497dcf2dff9e8efcfe5e4410de331302f5"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "2169badf06a1dba31c4e9e59bc505757b44c87330314fff27fba712f016c650e"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "3e976c3c0969906830738ce71a618d31988d077cbfc5808e9d385575489d30bb"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "f564e2af34ec3bca9502b75d64d426e0b2261d44c788b91a54e6cb4b38d0ee03"
+    sha256 cellar: :any_skip_relocation, sonoma:        "2f69df76b34fc58aa57c3abe112c259119c16d7d49650d3fa324f16af8a54567"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "bca7b7617606c45e75e70f64ec859c74f92c595c0fe65eaf4a43b177fd6c5d4c"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "de8207204d494a7c94974e9d2024277257be08417743f02392fdad87e0447895"
   end
 
   depends_on "pkgconf" => :build

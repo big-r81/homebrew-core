@@ -1,8 +1,8 @@
 class DockerCompose < Formula
   desc "Isolated development environments using Docker"
   homepage "https://docs.docker.com/compose/"
-  url "https://github.com/docker/compose/archive/refs/tags/v2.40.0.tar.gz"
-  sha256 "4b4a0989ac393f7c2bdacda565a167ee0c7347fb20d1e6110477ad4d18b28a02"
+  url "https://github.com/docker/compose/archive/refs/tags/v2.40.2.tar.gz"
+  sha256 "e42df0f5a473cb7af15b12daffb66584a2de294e9441795b1b2b79594d2bd2d3"
   license "Apache-2.0"
   head "https://github.com/docker/compose.git", branch: "main"
 
@@ -15,12 +15,12 @@ class DockerCompose < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "5d47f7f24c72e4cfee475a74500a102e10fe92f000063e3cb17b1a5fcdd0d576"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "c5e911ead5d0f5293392149bd3aa4bcdc17d00c421b10c527da901deb1e63f73"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "b8f06c35e27dbe1b4a3eb99186ecc899bd3fe284194aed6fc8d7e80b07a5c8e0"
-    sha256 cellar: :any_skip_relocation, sonoma:        "9007ffe0b128a8ba4a00fe65562a53547a0a66a4ff0d0ddbfa8edbb46c344a82"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "c50701802a50fd048825ca5eada7cab07990b5e635f133a19546e717fc09c946"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "ff58288afd95093afcbb79fbefcf111f06991f6699e6e73026db667cdbc05e08"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "d7a566d8c60dd28e5652e26c8150185578796d32643ff80999e62fa3914cc807"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "56f9c2e268208e4cc0fd1e9786f5da016d1e8719e74ede288fa7afa4fd407884"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "11b9445b1fcf0dc99232e9e4b2b383f7cbb7bb9c61f5e029a60ff09f0ca8f2ac"
+    sha256 cellar: :any_skip_relocation, sonoma:        "2ba9716f8ad90f0f265e764e685f730414d9d1b2d1f54bc1b16b6c88c774ee22"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "2e3a6c1621163e989e872115d932d02fa540dd520c196cbb2175fcf375a875ed"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "b67f84ecf6f7926e1811dfad68d80469b32fbdeb2c356b367307029ffba3e961"
   end
 
   depends_on "go" => :build

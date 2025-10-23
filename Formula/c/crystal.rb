@@ -5,8 +5,8 @@ class Crystal < Formula
 
   stable do
     # TODO: Replace arm64 linux bootstrap with official when available
-    url "https://github.com/crystal-lang/crystal/archive/refs/tags/1.18.0.tar.gz"
-    sha256 "a83be65dedefd6c83238777b9cc0f980057de9e6e6f29a80f14fe184a554fadc"
+    url "https://github.com/crystal-lang/crystal/archive/refs/tags/1.18.2.tar.gz"
+    sha256 "f2cd4b20f649ef716fcfa758972f36bb35f2f67e13991e3055226a0d101c19ca"
 
     resource "shards" do
       url "https://github.com/crystal-lang/shards/archive/refs/tags/v0.19.1.tar.gz"
@@ -20,12 +20,12 @@ class Crystal < Formula
   end
 
   bottle do
-    sha256 cellar: :any,                 arm64_tahoe:   "5f616f8763b81c60b55d77c7d8ea38e77b2cfe2ff44cc427e94173b81e7589ea"
-    sha256 cellar: :any,                 arm64_sequoia: "914187763c5ebb372044797c8631486c3798b64cda52e5eeadb50bb8dd634605"
-    sha256 cellar: :any,                 arm64_sonoma:  "34f041116cd17325b8647bc83b67f3ec46843657e1fe5ced026601c22aa7e221"
-    sha256 cellar: :any,                 sonoma:        "ed2bfde9138168610f426dc367bbe50ba154a860cfb4861b8d84d62767a4af31"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "b83227b82e79198cca3c883efe38f549106f1d03783ce56c301c9a761a9e5143"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "2bcc51a711ba5d2633f6d1d17680926e0e89fa2e0ba12c772ae06bab1ef4023b"
+    sha256 cellar: :any,                 arm64_tahoe:   "d9d9d8a302e0e077addabd4582a87016c9a42cfe838ccca342c93ce74701041e"
+    sha256 cellar: :any,                 arm64_sequoia: "557108f40e134b73ab0981588304d99938afb1a499127511fe2acf373d3f567b"
+    sha256 cellar: :any,                 arm64_sonoma:  "9671d7644ca65fae47d0749ff85b266914a4e9de2406e29e7e68f987bbca6883"
+    sha256 cellar: :any,                 sonoma:        "bb4a5e74c1eb39ae63cc8a7dfe9b577a72fd28d36a0600a2459e445e6de3bf73"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "cff98960a55b4706772a4879d5520e216d19132a77dc3b70d3705cc34e36c098"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "5306fac9bd46d271cd52e90c6c632e9a2f8e846b30dcfcae518f137d79525a20"
   end
 
   head do

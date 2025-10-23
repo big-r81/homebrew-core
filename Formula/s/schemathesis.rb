@@ -3,17 +3,17 @@ class Schemathesis < Formula
 
   desc "Testing tool for web applications with specs"
   homepage "https://schemathesis.readthedocs.io/"
-  url "https://files.pythonhosted.org/packages/c3/c0/8b76f73beb216a05b08fa7ee72622b9d6e518560846f07c53620273c6352/schemathesis-4.3.3.tar.gz"
-  sha256 "aa854051b86ae640000e752fb2dc540999a6588e0379a70386f525e7029cbe7f"
+  url "https://files.pythonhosted.org/packages/f7/6c/23d2efaf4747e3c241abbc5f7506ea2c7b67b1adee69e5eca9c9a62e6bfd/schemathesis-4.3.10.tar.gz"
+  sha256 "2815bed1f37c5a1d73125e90590e714a8de8ae87694f6bb7fd72786f067490e2"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any,                 arm64_tahoe:   "6cb675323478393de48912d9be376747927abd246c6d9da8110b51483b65f832"
-    sha256 cellar: :any,                 arm64_sequoia: "1cabfc457b7dca9c3706fabf6ce0f85ee90d52afdb8c2c4f2134ec0e6fb70faa"
-    sha256 cellar: :any,                 arm64_sonoma:  "f59fb2bb53d76838570c867d51d8d5e2b75315117ebcc0b2a69d71ddfabe36e6"
-    sha256 cellar: :any,                 sonoma:        "4e1bec2c50b7037a3d9d4e32d816305fa2045ecd8831ac3a6e96857f99afded0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "57fab775997e57a956a660b6a40f6dcdd32608c75d6d42def750af3197e27cc0"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "fcfd573ed94df30b857d3fec2095796c237ea53da130f3e8672683610924421d"
+    sha256 cellar: :any,                 arm64_tahoe:   "4d2dbe38e82f9581f3a5aa0e245c2f428fa1c48d1308ac35fe347dac14259cbf"
+    sha256 cellar: :any,                 arm64_sequoia: "81f39f7810e4266fcd55fb57d4770aae22c9bd3c4e8cddf7d723149ddb0fc90a"
+    sha256 cellar: :any,                 arm64_sonoma:  "02717d5ef008e823319a1cbb4ba58228b15b565d125bb7073ea994828ed4153b"
+    sha256 cellar: :any,                 sonoma:        "cd3c7ab9ad0c26de82ecb0426c0e5a810edc42a5295d08c2563297f18ceb8af8"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "b15c59f3ef6679d3cd81def9a900c57714c0f99f22a8fa6200fdd4eefa035e08"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "1db9396ab50d2dde227d4720800e71da998e12dde0fe2a31b9826e7628efdbc7"
   end
 
   depends_on "certifi" => :no_linkage
@@ -29,8 +29,8 @@ class Schemathesis < Formula
   end
 
   resource "arrow" do
-    url "https://files.pythonhosted.org/packages/2e/00/0f6e8fcdb23ea632c866620cc872729ff43ed91d284c866b515c6342b173/arrow-1.3.0.tar.gz"
-    sha256 "d4540617648cb5f895730f1ad8c82a65f2dad0166f57b75f3ca54759c4d67a85"
+    url "https://files.pythonhosted.org/packages/b9/33/032cdc44182491aa708d06a68b62434140d8c50820a087fac7af37703357/arrow-1.4.0.tar.gz"
+    sha256 "ed0cc050e98001b8779e84d461b0098c4ac597e88704a655582b21d116e526d7"
   end
 
   resource "attrs" do
@@ -89,8 +89,8 @@ class Schemathesis < Formula
   end
 
   resource "hypothesis" do
-    url "https://files.pythonhosted.org/packages/7d/ca/31352c7e7aa623eeb712efb415e7934d7bb7068983e8edfd688c647dcbff/hypothesis-6.141.0.tar.gz"
-    sha256 "a66861954dc1768945eda83ca28a9bbb5bc59a45edae899c219e2dd85a8ddd43"
+    url "https://files.pythonhosted.org/packages/47/83/8f76d7c965beb4d3a65d188232c32db97b0799b0e893227d520d5d2a0144/hypothesis-6.142.2.tar.gz"
+    sha256 "c4204a2ce327e45fbaf83a2b58142a285135698dc1d08e368ae9901f06b49e64"
   end
 
   resource "hypothesis-graphql" do
@@ -109,8 +109,8 @@ class Schemathesis < Formula
   end
 
   resource "iniconfig" do
-    url "https://files.pythonhosted.org/packages/f2/97/ebf4da567aa6827c909642694d71c9fcf53e5b504f2d96afea02718862f3/iniconfig-2.1.0.tar.gz"
-    sha256 "3abbd2e30b36733fee78f9c7f7308f2d0050e88f0087fd25c2645f63c773e1c7"
+    url "https://files.pythonhosted.org/packages/72/34/14ca021ce8e5dfedc35312d08ba8bf51fdd999c576889fc2c24cb97f4f10/iniconfig-2.3.0.tar.gz"
+    sha256 "c76315c77db068650d49c5b56314774a7804df16fee4402c1f19d6d15d8c4730"
   end
 
   resource "isoduration" do
@@ -248,14 +248,14 @@ class Schemathesis < Formula
     sha256 "64be704a875d2a59753d80ee8a533c3fe183e3f06807ff7dc2232938ccb01549"
   end
 
-  resource "types-python-dateutil" do
-    url "https://files.pythonhosted.org/packages/fc/83/24ed25dd0c6277a1a170c180ad9eef5879ecc9a4745b58d7905a4588c80d/types_python_dateutil-2.9.0.20251008.tar.gz"
-    sha256 "c3826289c170c93ebd8360c3485311187df740166dbab9dd3b792e69f2bc1f9c"
-  end
-
   resource "typing-extensions" do
     url "https://files.pythonhosted.org/packages/72/94/1a15dd82efb362ac84269196e94cf00f187f7ed21c242792a923cdb1c61f/typing_extensions-4.15.0.tar.gz"
     sha256 "0cea48d173cc12fa28ecabc3b837ea3cf6f38c6d1136f85cbaaf598984861466"
+  end
+
+  resource "tzdata" do
+    url "https://files.pythonhosted.org/packages/95/32/1a225d6164441be760d75c2c42e2780dc0873fe382da3e98a2e1e48361e5/tzdata-2025.2.tar.gz"
+    sha256 "b60a638fcc0daffadf82fe0f57e53d06bdec2f36c4df66280ae79bce6bd6f2b9"
   end
 
   resource "uri-template" do

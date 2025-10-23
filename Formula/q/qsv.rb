@@ -1,8 +1,8 @@
 class Qsv < Formula
   desc "Ultra-fast CSV data-wrangling toolkit"
   homepage "https://qsv.dathere.com/"
-  url "https://github.com/dathere/qsv/archive/refs/tags/8.0.0.tar.gz"
-  sha256 "9f6700c5b8c8246970bb7b76d73f0714a113b707fecf8b6381dd1031c65aa300"
+  url "https://github.com/dathere/qsv/archive/refs/tags/8.1.1.tar.gz"
+  sha256 "5c929abe3ce9945de1a492e32fddc73ee7e786a0171ddd816ff0b06f5b77a59b"
   license any_of: ["MIT", "Unlicense"]
   head "https://github.com/dathere/qsv.git", branch: "master"
 
@@ -15,12 +15,12 @@ class Qsv < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "cd3342c6cea0dd626c6c7771cdc1b8e7f6e7461640bec365146ea37c64c6eadf"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "f7424c4de582fb1ec84f558d5ad60a016e1ab9f49f94be6640295321961469ce"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "816918489466ee54c9a14ca91081842df39b409cf5c7f6d22bd6d38d4468f131"
-    sha256 cellar: :any_skip_relocation, sonoma:        "fcaad6251ef91d24c001e7980dcbd73398e534e9e98e2042443015d471093645"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "34f57576741f9769930da51f525ba7f657df77cee94660bbd6a3a743e334d621"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "7b6b38d99cfb9a85659ce613b29fdde13cc5a90c04f85012cc5063ff569cef6a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "4b579dca33f502fafeb388f53fa349ec8ff41f14fae23576d527b26c8f1b0a18"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "acc91aa617f5373590c13047006b2e73ef7be1c101a490cf46294c6d88e8c05f"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "d82390dfceb1170462b902f0ecd4d63440210298b0c298ca4f3f271f737c096a"
+    sha256 cellar: :any_skip_relocation, sonoma:        "f7acaa5f270d0874252f20bde4f391af0b8485d81ef8dd84347affa77c6b77c8"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "0029c376a47fb4d804e9b03cdf01a2e264b227d62c07826cda4c6e4d0059629b"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "78e5f9f37c9bd5bc41391d1d7879235366d48f787b5bd18509cc3c72a2625c9d"
   end
 
   depends_on "cmake" => :build # for libz-ng-sys

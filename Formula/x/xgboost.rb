@@ -1,8 +1,8 @@
 class Xgboost < Formula
   desc "Scalable, Portable and Distributed Gradient Boosting Library"
   homepage "https://xgboost.ai/"
-  url "https://github.com/dmlc/xgboost/releases/download/v3.0.5/xgboost-src-3.0.5.tar.gz"
-  sha256 "0776b59fad03548c447cb1e188469761241ffb3b36154dc8a59735f11d262dc2"
+  url "https://github.com/dmlc/xgboost/releases/download/v3.1.1/xgboost-src-3.1.1.tar.gz"
+  sha256 "b2bb9c93f28fe7e401dbe592eb7990f5382baa712b02301eb8fd4cdb6c676731"
   license "Apache-2.0"
 
   livecheck do
@@ -11,14 +11,12 @@ class Xgboost < Formula
   end
 
   bottle do
-    sha256 cellar: :any,                 arm64_tahoe:   "30d5eab5d9c6c94e6bdf3a15c5cb5864235ef72ddec54fe24e47c4d2a5ab10ae"
-    sha256 cellar: :any,                 arm64_sequoia: "90283850bc034c32485d67e03523284337da40cba581d91dbe23802564ab0f34"
-    sha256 cellar: :any,                 arm64_sonoma:  "414bd6df6f375bb9375b4cc1e17787a0a90e6f67462baabd8454880f8445749d"
-    sha256 cellar: :any,                 arm64_ventura: "e88313cfaf68176a466251dfa116322b94c4b7eeef5606059b46ea77ef41a0e5"
-    sha256 cellar: :any,                 sonoma:        "813f4f6b94b159b3f59f3714b4a192c0e78e5ef1d7851988eb8648eab168afa4"
-    sha256 cellar: :any,                 ventura:       "a0722dce32c9757c1517b76a7c539d6b9fb341c5469ab9e7227a52b97514cbee"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "5865b829160ac961ef9c44f3bd0f6bec49e824da4bc57a6946eb6871bf76448d"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "aed77e5967fbbe674eb89120f7946e35f0a9ce665eaba3dc731444904d796fd3"
+    sha256 cellar: :any,                 arm64_tahoe:   "7c0f640db107022b4d002c42809f6cf0a626aa215a3dffd96100980ed49b1f5a"
+    sha256 cellar: :any,                 arm64_sequoia: "1339f216f2fb7297e97434ecd101102f314ba9e7d9aefbd0073bbcd0da45ca7c"
+    sha256 cellar: :any,                 arm64_sonoma:  "61a07a3112f0d7759a9963e816146dcfbb08f96bf30aeb1c0755fd52f59f8dd2"
+    sha256 cellar: :any,                 sonoma:        "2334f59aa986eeb42c1eeb8fe53519b6b8eaa20bfbed9916d42b2ebf2db8a7c2"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "89749cd336ae9751c0afa6b9cc9b664f11d489bcbd829e957c5fe4116eabbddd"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "a2308ed167d7bf1701d546f36c4e4db0452fa3a3ec1651bfe065db5826a6c9ed"
   end
 
   depends_on "cmake" => :build

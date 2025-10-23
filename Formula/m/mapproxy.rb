@@ -3,28 +3,29 @@ class Mapproxy < Formula
 
   desc "Accelerating web map proxy"
   homepage "https://mapproxy.org/"
-  url "https://files.pythonhosted.org/packages/08/9a/a2141736315337d427310b0d51759b67f56aef540ca3f540cad890685a54/mapproxy-5.1.1.tar.gz"
-  sha256 "df7dc32a02f8cd280b541d1ea5e7b0b0f0a4d1f3b7ca173bfad4410cec163389"
+  url "https://files.pythonhosted.org/packages/c0/01/3e5ee20ab194ba5a5a97bf24c46a077f27a1c5cfd81e98fa2afa08aa2e28/mapproxy-6.0.0.tar.gz"
+  sha256 "1c82480dec8ed61504bf669cea2253ccd0e7127fb287ec3b4f34569f696d25b4"
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any,                 arm64_tahoe:   "34b4ef1b2365dc18c40bdc4aab52aec7d86edce40398da39a565a48e71e0f9f8"
-    sha256 cellar: :any,                 arm64_sequoia: "a365482cae7fcaba7d32acb6fabed5de75a838bed3c2fd4ede0d60d0e02456f7"
-    sha256 cellar: :any,                 arm64_sonoma:  "4aca8861d8eb4ea70851061be2d7d47701e3e4e2f4f5fd14cf80105344b23a47"
-    sha256 cellar: :any,                 sonoma:        "b7f1bca3d9aedcfdc2f1d9323a37882c33f412df585eab9227505db093f1ba7c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "5e71728068699422f42bd706a364be43d9eb769090daa4442baace77ae115c42"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "7c673b4996b47c646ca4ca5b84a6d1d40b255f1b8b07870dc5a3771463c80788"
+    sha256 cellar: :any,                 arm64_tahoe:   "bb6f28cac8d3c4e40fb29681377caa49740d9a99a1cf3727934093c8921a9f04"
+    sha256 cellar: :any,                 arm64_sequoia: "755fda386852e471021f1fa2eb05bfa4f3af5abdccec8e4e6098f7338f4519f4"
+    sha256 cellar: :any,                 arm64_sonoma:  "72363021accda8c3880d4f00b7da5c3cbbbbc7d6aa8f4faa087866fd440f5c04"
+    sha256 cellar: :any,                 sonoma:        "287aa830539b53f7125eb3547738cff36df0ce55a35fbe909dcbb845658454be"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "f7d132d7d9201a6e03f16f9286276024dfdf323f51180c1583c632ca76628d7d"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "7fad2bb3366611d42fd101408c37fd76150f68a0aecc4a7bf3cecf35ee8dba15"
   end
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build # for rpds-py
-  depends_on "certifi"
+  depends_on "certifi" => :no_linkage
   depends_on "geos" # for shapely
   depends_on "libyaml"
   depends_on "numpy" # for shapely
-  depends_on "pillow"
+  depends_on "pillow" => :no_linkage
   depends_on "proj"
-  depends_on "python@3.13"
+  depends_on "python@3.14"
+  depends_on "rpds-py" => :no_linkage
 
   uses_from_macos "libxml2", since: :ventura
   uses_from_macos "libxslt"
@@ -34,13 +35,23 @@ class Mapproxy < Formula
   end
 
   resource "attrs" do
-    url "https://files.pythonhosted.org/packages/5a/b0/1367933a8532ee6ff8d63537de4f1177af4bff9f3e829baf7331f595bb24/attrs-25.3.0.tar.gz"
-    sha256 "75d7cefc7fb576747b2c81b4442d4d4a1ce0900973527c011d1030fd3bf4af1b"
+    url "https://files.pythonhosted.org/packages/6b/5c/685e6633917e101e5dcb62b9dd76946cbb57c26e133bae9e0cd36033c0a9/attrs-25.4.0.tar.gz"
+    sha256 "16d5969b87f0859ef33a48b35d55ac1be6e42ae49d5e853b597db70c35c57e11"
+  end
+
+  resource "babel" do
+    url "https://files.pythonhosted.org/packages/7d/6b/d52e42361e1aa00709585ecc30b3f9684b3ab62530771402248b1b1d6240/babel-2.17.0.tar.gz"
+    sha256 "0c54cffb19f690cdcc52a3b50bcbf71e07a808d1c80d549f2459b9d2cf0afb9d"
   end
 
   resource "future" do
     url "https://files.pythonhosted.org/packages/a7/b2/4140c69c6a66432916b26158687e821ba631a4c9273c474343badf84d3ba/future-1.0.0.tar.gz"
     sha256 "bd2968309307861edae1458a4f8a4f3598c03be43b97521076aebf5d94c07b05"
+  end
+
+  resource "jinja2" do
+    url "https://files.pythonhosted.org/packages/df/bf/f7da0350254c0ed7c72f3e33cef02e048281fec7ecec5f032d4aac52226b/jinja2-3.1.6.tar.gz"
+    sha256 "0137fb05990d35f1275a587e9aee6d56da821fc83491a0fb838183be43f66d6d"
   end
 
   resource "jsonschema" do
@@ -74,13 +85,8 @@ class Mapproxy < Formula
   end
 
   resource "referencing" do
-    url "https://files.pythonhosted.org/packages/2f/db/98b5c277be99dd18bfd91dd04e1b759cad18d1a338188c936e92f921c7e2/referencing-0.36.2.tar.gz"
-    sha256 "df2e89862cd09deabbdba16944cc3f10feb6b3e6f18e902f7cc25609a34775aa"
-  end
-
-  resource "rpds-py" do
-    url "https://files.pythonhosted.org/packages/e9/dd/2c0cbe774744272b0ae725f44032c77bdcab6e8bcf544bffa3b6e70c8dba/rpds_py-0.27.1.tar.gz"
-    sha256 "26a1c73171d10b7acccbded82bf6a586ab8203601e565badc74bbbf8bc5a10f8"
+    url "https://files.pythonhosted.org/packages/22/f5/df4e9027acead3ecc63e50fe1e36aca1523e1719559c499951bb4b53188f/referencing-0.37.0.tar.gz"
+    sha256 "44aefc3142c5b842538163acb373e24cce6632bd54bdb01b21ad5863489f50d8"
   end
 
   resource "shapely" do
@@ -94,7 +100,7 @@ class Mapproxy < Formula
   end
 
   def python3
-    "python3.13"
+    "python3.14"
   end
 
   def install

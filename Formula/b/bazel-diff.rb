@@ -1,12 +1,12 @@
 class BazelDiff < Formula
   desc "Performs Bazel Target Diffing between two revisions in Git"
   homepage "https://github.com/Tinder/bazel-diff/"
-  url "https://github.com/Tinder/bazel-diff/releases/download/11.0.0/bazel-diff_deploy.jar"
-  sha256 "32af8a490b8fefeb5f67014c432a7bd459a34b09a2dffc3677160551c7c3fea2"
+  url "https://github.com/Tinder/bazel-diff/releases/download/12.0.0/bazel-diff_deploy.jar"
+  sha256 "4371973e576aaa9fbff81a111b082819f49ce169962520472d19db03c2889830"
   license "BSD-3-Clause"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, all: "6120440adada18c2c0297510cabf3f64cccd1dda0c22a7aae0bb2b9af71e77c8"
+    sha256 cellar: :any_skip_relocation, all: "377dd08298b91d08bab39211cf95c842250078bfe78d583329b9c7333ba00a5c"
   end
 
   depends_on "bazel" => :test

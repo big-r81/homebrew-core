@@ -1,8 +1,8 @@
 class BlockGooseCli < Formula
   desc "Open source, extensible AI agent that goes beyond code suggestions"
   homepage "https://block.github.io/goose/"
-  url "https://github.com/block/goose/archive/refs/tags/v1.10.2.tar.gz"
-  sha256 "c20d0b46aaceb9b21d512ca50dc5c55aa4ab7704d6357adbbb3b966fd1c96598"
+  url "https://github.com/block/goose/archive/refs/tags/v1.11.1.tar.gz"
+  sha256 "a6dc72b31d238e96ecff2fada5e5ac2068e2e51ce8094f5d7b8827497b819264"
   license "Apache-2.0"
   head "https://github.com/block/goose.git", branch: "main"
 
@@ -12,12 +12,12 @@ class BlockGooseCli < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "731e240ffbfb0476d9a260362bf020042c8a830e8771351b8bb9bcac58baebe3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "7c256829df7fa47697475d10c395eecfa0c915acd8086d315366d791d7e07e1c"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "d2f14bd78c8a925630ec528cdaa9065de7905fe916678a700a040827b4fb0967"
-    sha256 cellar: :any_skip_relocation, sonoma:        "6e435d395f477aeb07e14b3e0558ff75264323402ef2a69921e7d4db6f005262"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "d2e6b4a559f32dfe29155e30bd28949a2627bf254fd087de35908aecc38d0ad6"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "e0daae044aa63f04ccc213968d80125db985576528b1c6abe6906994575fba81"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "4529d97058efc3596b7cf16cb8dfa6aa7b44b6ec139f9ab156c78ac5f58b96fc"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "07c26c343d9af075deff955e0ccb6786517888a67c028cc922a5b9fc36db0d9c"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "3d70dc8c62cd804fac5728e200a5054bb066af2984912b3a726a8e2572821cbf"
+    sha256 cellar: :any_skip_relocation, sonoma:        "01565c355c875e456c8c80e14fccb72d1753177b606f890c3ba9f091f27d674f"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "bc0712545d14a02497fa76a8c3c8a31c0a7ccef08a817678742cf4a22cdf0d55"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "dd9ffcc7302b21c64e3cfe15603f34cbcf0c45faffbae9855635c441665819a3"
   end
 
   depends_on "pkgconf" => :build

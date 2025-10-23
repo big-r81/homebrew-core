@@ -1,18 +1,23 @@
 class GithubMcpServer < Formula
   desc "GitHub Model Context Protocol server for AI tools"
   homepage "https://github.com/github/github-mcp-server"
-  url "https://github.com/github/github-mcp-server/archive/refs/tags/v0.18.0.tar.gz"
-  sha256 "ff343ac3c9c18f6e93bd6c53bae50943677638e15913e10d3ed6e40ce23231d3"
+  url "https://github.com/github/github-mcp-server/archive/refs/tags/v0.19.1.tar.gz"
+  sha256 "276d9814cdefb851f447df00c4f26244aab15ca6d1cf7a9ea3f9a0b481692587"
   license "MIT"
   head "https://github.com/github/github-mcp-server.git", branch: "main"
 
+  livecheck do
+    url :stable
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "2be89a2cd30aed509e9a4a49f8dd4113edd6cca5b88d79a4f4bcea9c51f79c63"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "2be89a2cd30aed509e9a4a49f8dd4113edd6cca5b88d79a4f4bcea9c51f79c63"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "2be89a2cd30aed509e9a4a49f8dd4113edd6cca5b88d79a4f4bcea9c51f79c63"
-    sha256 cellar: :any_skip_relocation, sonoma:        "9547148282f0e78325467cf75dfd4713af1854276a95e281951b2ae6f346dfa3"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "259f6ee63be73ce02948530c22ca16a3b98768c364945b5edf7c33ba2a4def6a"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "4ce7621852d089e806aebcb9a3419ebabd09c2b208fb51c90dd15723fa00cef4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "bedba2a0e60598983a8d604b1be47d7874eb272b5495db7f60d03faa0062f633"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "bedba2a0e60598983a8d604b1be47d7874eb272b5495db7f60d03faa0062f633"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "bedba2a0e60598983a8d604b1be47d7874eb272b5495db7f60d03faa0062f633"
+    sha256 cellar: :any_skip_relocation, sonoma:        "80571472bf456d51caf6ebaa4cd5a19bb97993cb74af61a2d263f8e45feb49be"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "2b402b4eac305d3f2ba6b2ab882f8a90b1c7ccac41655aab0de826e31be495bb"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "f31ec9980686b88fd63749d028f0a74d9c2095d608594974b80956b452a31fca"
   end
 
   depends_on "go" => :build

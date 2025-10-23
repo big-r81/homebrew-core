@@ -1,17 +1,17 @@
 class CodeServer < Formula
   desc "Access VS Code through the browser"
   homepage "https://github.com/coder/code-server"
-  url "https://registry.npmjs.org/code-server/-/code-server-4.104.3.tgz"
-  sha256 "27dfb0567eb59862cfc78c1a320ef74af0b590005426253a7c35538809353026"
+  url "https://registry.npmjs.org/code-server/-/code-server-4.105.1.tgz"
+  sha256 "4a716e1f6294eecde5ffdbfa2af146df91991ce53115d4d3e8e86d101b2101c9"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "ac59a336c7b47a370ec6d596b2024e5cea243ca53a987349e4857a546bab614c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "26731dcdbd4c0dca015301fd2b15db5db0e660e6a4f00e9fec5adf8b9407323e"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "7e3f7dc6a8820c775cbe3a5539bb4d96f5b17a2b89931e34caa9d3888d532adc"
-    sha256 cellar: :any_skip_relocation, sonoma:        "ee7c477b51dc91fced1008acd3660630456b3f4e02170e2581b9613830860437"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "b8ee99614681209317a3a0749d31b513e5f7e871f120d09c21c150e3d4139260"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "d5860ad756a7ff85459df953e101d01e103f5e4a6c05d02f371c0069d3ec1716"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "e94eb55d2deb5c2076abe720bbd5149e4828db1ff294bdb72bd2dc473c19ec14"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "93d9c0755bdc8d848c0bbf0c395283f58e1d87cb1e23b75735fc1f516c452d19"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "b8ee927ed6da8dfdd3a198ec68e753dc1a84fda1981bf57d55a6f6f225813c39"
+    sha256 cellar: :any_skip_relocation, sonoma:        "2a80402618b04f77cbc21372b45a97f1d75f0eaf7678c6247246c381627f544e"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "3224ec50593d8b165dba3df4f78edb2e0c9346e61b7f9f805f01ea18ef075cee"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "1b94ac571bb34fcefda67d9b2fc18b929341667927dba4ea063bc5d10016a33d"
   end
 
   depends_on "pkgconf" => :build

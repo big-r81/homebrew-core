@@ -1,17 +1,17 @@
 class Lmod < Formula
   desc "Lua-based environment modules system to modify PATH variable"
   homepage "https://lmod.readthedocs.io"
-  url "https://github.com/TACC/Lmod/archive/refs/tags/9.0.tar.gz"
-  sha256 "8adecae04b849d4faf10c00e777c84ceff8a14f2869599d82d09d1445eaf1847"
+  url "https://github.com/TACC/Lmod/archive/refs/tags/9.0.2.tar.gz"
+  sha256 "e84688cc7ba2186bd748b236f91fc8b2eabb87a39d7ccefb0aedf8c24a480b85"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any,                 arm64_tahoe:   "3da0c18e60fea3b338b51d43600f9ab7de792391b0c11a47e3297d7b4b6fb07a"
-    sha256 cellar: :any,                 arm64_sequoia: "7a065655775b6b8146764c8735efd2b17f677c0bf82414c778f34cd3b6a95a6f"
-    sha256 cellar: :any,                 arm64_sonoma:  "36669ed2b79923fcacab20a54486ee35b1ed80acb467c821398d511574ae0ec4"
-    sha256 cellar: :any,                 sonoma:        "1c22a30101e7b9864952a9e7b67048ba88e0123948559f0d779db4aa54964825"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "3fcb3a9102467f9de6744212688bdfc9db27cadd075d63a4b955345d5639bd5e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "87521396d3c8d6f239366f3e4f3b48c86981cbfcc6ce8d5ca720137dcfecd67e"
+    sha256 cellar: :any,                 arm64_tahoe:   "bceb0a4a8ff3765738f118f8323f96ae0488281834a47a289ad39fcf0ff85159"
+    sha256 cellar: :any,                 arm64_sequoia: "840208e7d62bcdfb5dd13f7ac6ca8693a7eba3dd7fb2b19c09a847e3c5c105e7"
+    sha256 cellar: :any,                 arm64_sonoma:  "2f1590a0aa6ea9f80e10dbb1fb0404877d86e17b0f6dd43e73095e9cbefdb9b9"
+    sha256 cellar: :any,                 sonoma:        "cdc99fc9a8d1c7246e1c38fe92c5dc12d466731ccf5fee7674312501708d0456"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "6e7995c48480b6d5f77b82b528faff428537616c1d41f7b4c9dcb23b9d9985d3"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "0a9b2dcabdf13f126ff4c516c22118fae91ef91ffc153df99256461c332a20c7"
   end
 
   depends_on "luarocks" => :build

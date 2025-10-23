@@ -1,20 +1,18 @@
 class ApiLinter < Formula
   desc "Linter for APIs defined in protocol buffers"
   homepage "https://linter.aip.dev/"
-  url "https://github.com/googleapis/api-linter/archive/refs/tags/v1.71.0.tar.gz"
-  sha256 "6010f354cc56f17a9f7750718baef40edb65255f879a821738c0d925acdba804"
+  url "https://github.com/googleapis/api-linter/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "e42c23eb6ee3b040555453b8bb92a624f8a388821db53ff5691c8a188deb37a7"
   license "Apache-2.0"
   head "https://github.com/googleapis/api-linter.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "9a487c080b0fd9e904c4a111b1b947c25544d2dc0530e53d9c2b6ff5ade3e4b9"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "12bd1b466c3175983210bd818455918ac11502b0abadca934d66be631b66b48e"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "12bd1b466c3175983210bd818455918ac11502b0abadca934d66be631b66b48e"
-    sha256 cellar: :any_skip_relocation, arm64_ventura: "12bd1b466c3175983210bd818455918ac11502b0abadca934d66be631b66b48e"
-    sha256 cellar: :any_skip_relocation, sonoma:        "e527afef6842be4adb9872ea73752cfeffb8a305d87d57891928ea145ac7e7cf"
-    sha256 cellar: :any_skip_relocation, ventura:       "e527afef6842be4adb9872ea73752cfeffb8a305d87d57891928ea145ac7e7cf"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "9ea32adaf18cdd20b912fcd804238e24650105da414558e1cf7acc969d111a27"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "b981041250fb8851c3befaab8b0eb08bfc24407ef7a3685ca812f296e06ee914"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "6a7a163028bf85f562da0a15a1885f5ed092039bcc2238d8b94d8f00d5d8370a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "6a7a163028bf85f562da0a15a1885f5ed092039bcc2238d8b94d8f00d5d8370a"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "6a7a163028bf85f562da0a15a1885f5ed092039bcc2238d8b94d8f00d5d8370a"
+    sha256 cellar: :any_skip_relocation, sonoma:        "2f301a9883efdce8e8bd950fdbf0842919defef460b13ce36a96a0c39e630d06"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "05fb0f72cab0c1eb5b0dbe9029e5eb378db7d652bf1d9619c77a5f6cea8290c7"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "f748f4f8d76703b2491bb1c39981e68f68ae0ef3702b870a4145263981cc045e"
   end
 
   depends_on "go" => :build

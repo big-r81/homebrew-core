@@ -1,17 +1,17 @@
 class VercelCli < Formula
   desc "Command-line interface for Vercel"
   homepage "https://vercel.com/home"
-  url "https://registry.npmjs.org/vercel/-/vercel-48.4.0.tgz"
-  sha256 "744c88c966addcf1767a90a2c7691b666fd62a9f7af2cba2df4870ac79bdcacd"
+  url "https://registry.npmjs.org/vercel/-/vercel-48.5.0.tgz"
+  sha256 "bbdd66fe00b7f52d32f1bcf6f4ab797f054630cb660a01a97478c3ad89d86e70"
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any,                 arm64_tahoe:   "68aea528315642ee8904e8138d2a901011eea97d19ff32209b3ad7da9b4886d8"
-    sha256 cellar: :any,                 arm64_sequoia: "778402cc2178517c3702156403ee8cc2ca5dd0acb52bf41d0fb20eab1d7b47f6"
-    sha256 cellar: :any,                 arm64_sonoma:  "778402cc2178517c3702156403ee8cc2ca5dd0acb52bf41d0fb20eab1d7b47f6"
-    sha256 cellar: :any,                 sonoma:        "64137612b9bef2a303dc139ddbe745c3fd93011d2d17d5265636c5d0b70b66b8"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "f956c55e06930dae28df150830310340db486fa2ed55ee2245fe37a94ef60996"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "cfce82d5ce56e5144a4c9230b4d46d04ef215e16d9ddad66345838ff6e358416"
+    sha256 cellar: :any,                 arm64_tahoe:   "85d2ae64b54cd2419b7c7e46aa8107c6b0020aae5ba63942d0959a498cd35a15"
+    sha256 cellar: :any,                 arm64_sequoia: "f60438f2fdf62d0baedd5f09f62d8c9ae7b326484d07ed7059f68ae3d6a9c085"
+    sha256 cellar: :any,                 arm64_sonoma:  "f60438f2fdf62d0baedd5f09f62d8c9ae7b326484d07ed7059f68ae3d6a9c085"
+    sha256 cellar: :any,                 sonoma:        "01423e0a5454953d4a070d734db77b4be7cce656d575ad1662356e894df2be00"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "a06d8160e64ae05b75eabfea587a274b86a959e70c8f6da620eaa86796187f57"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "c222612742183ba1d42e97bb98ca31de136c3e5b5f072055adf6f9f24e0e41b1"
   end
 
   depends_on "node"

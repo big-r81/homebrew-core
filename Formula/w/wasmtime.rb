@@ -2,8 +2,8 @@ class Wasmtime < Formula
   desc "Standalone JIT-style runtime for WebAssembly, using Cranelift"
   homepage "https://wasmtime.dev/"
   url "https://github.com/bytecodealliance/wasmtime.git",
-      tag:      "v37.0.2",
-      revision: "7a95dd3259f40707966445e9c32d8e1a3bf9b326"
+      tag:      "v38.0.2",
+      revision: "b27d62c06bcf0ed6c9f3382a7adbbb6f50996bd7"
   license "Apache-2.0" => { with: "LLVM-exception" }
   head "https://github.com/bytecodealliance/wasmtime.git", branch: "main"
 
@@ -16,12 +16,12 @@ class Wasmtime < Formula
   end
 
   bottle do
-    sha256 cellar: :any,                 arm64_tahoe:   "4deacf752f5f10d1a4097e84d8e515b507fa123e5a8aea6c532aa85ac0ea3994"
-    sha256 cellar: :any,                 arm64_sequoia: "b07f4e7781b665b1ce8f1dc7dad251f0168c199b04f00a23e2db662d9ddf4daa"
-    sha256 cellar: :any,                 arm64_sonoma:  "b490aa86dac0ac19f4e7510a818feea6ba59c7c2e762a2bfcb7ffd7c8e535c87"
-    sha256 cellar: :any,                 sonoma:        "ff67076c1e852f06a15d7660b7b3d193c57b002152f73c1f19c2e649e514bad5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "acf48f02dce73229e5b9ea010bd2f0dffca5bc805ece43c675ee481c275835a7"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "ed45bd29d334ce1bd0b732bf2b7013ab8d41d714ab58ea86476c160814ae5cea"
+    sha256 cellar: :any,                 arm64_tahoe:   "3ffb1f71af5c666c2e997a64548cd1c78e28d469ad040ea1fbfa166dbbd81896"
+    sha256 cellar: :any,                 arm64_sequoia: "4067cb19abe66501e752a9c8a72fba80bf79e75bb16995b59825ce961adaec73"
+    sha256 cellar: :any,                 arm64_sonoma:  "40b8329856833697af6d1abadb998318a4e7f780fa6f7150928223ba5d7e5206"
+    sha256 cellar: :any,                 sonoma:        "5b930d73daaca5043606324d0455b13aceabbb5f1440b7fe74e178705927a6fa"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "4fa6bbc4efb38ae6b4c07c597d1d793ac4c337809255f15953305b697f834448"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "c51408148ce550cb99fc7a70d89bd6d559cfdea321fddf500e63bf6a91aff973"
   end
 
   depends_on "cmake" => :build

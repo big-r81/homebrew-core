@@ -1,8 +1,8 @@
 class Hugo < Formula
   desc "Configurable static site generator"
   homepage "https://gohugo.io/"
-  url "https://github.com/gohugoio/hugo/archive/refs/tags/v0.151.2.tar.gz"
-  sha256 "111f545201b2bedb38313e9d69501cf92f440ab60bf2e903647d3e02af9490a3"
+  url "https://github.com/gohugoio/hugo/archive/refs/tags/v0.152.1.tar.gz"
+  sha256 "f58ebd93739869d9475ae219fbafd1991237a4267f7de958719e21d309b3b3e3"
   license "Apache-2.0"
   head "https://github.com/gohugoio/hugo.git", branch: "master"
 
@@ -12,12 +12,12 @@ class Hugo < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "6c5dc56228125eb4a776834c9162a72e5965ca7156d05740e7e8194bfc542e23"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "50fe1912365c61a0efddc04006d24e5f106d94949d82eb05a417eb2cdb9c550b"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "ca7d7615be4c59db2f7c2bc46264d4bdd9ab48ec8ab57b506560e285a2bdda80"
-    sha256 cellar: :any_skip_relocation, sonoma:        "445e63a43139c1036a9476422042cc795e3735d10847b5d35b1c14e28406c7e2"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "81ba393ccb7f11744b58948ca0816cd35a20c6a17aab6dfb5bfe93f5c647e445"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "c4d13cfba225df24fcf636e52d7a9fdb95936016c8edd771aa7afbdaad321e16"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "d7150997616d3b23f0f6e536fc0ce1eaff35b5e9398a7f545b660bdd44757790"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "91708127bfbe0f96e9a945268853c718858688a8f33eff36858968d7d8e9eaba"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "8f53244750583ef673a6a36f9fb5b85038a8184dca34449ccf37f5b75a7f52c5"
+    sha256 cellar: :any_skip_relocation, sonoma:        "d057c9b28f214914b4f7a081f0ec24c25559e5f245688cfdfa4feeed228e8543"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "9f750986b08da3701e571b20ce20bedfbff306e8f3c94235d6e5923bfee85144"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "eda742915ed6c6d4755cd531f07900c75b73a00d994c493bb177bf56ce1777a6"
   end
 
   depends_on "go" => :build

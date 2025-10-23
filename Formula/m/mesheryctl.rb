@@ -2,20 +2,20 @@ class Mesheryctl < Formula
   desc "Command-line utility for Meshery, the cloud native management plane"
   homepage "https://meshery.io"
   url "https://github.com/meshery/meshery.git",
-      tag:      "v0.8.139",
-      revision: "676b76ff950d1eee937c41492356a11432330be3"
+      tag:      "v0.8.141",
+      revision: "5f5c5c0eb93ade3c7a181e3d8d5b4d45390bf9cd"
   license "Apache-2.0"
   head "https://github.com/meshery/meshery.git", branch: "master"
 
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "fbba602a8f412efc45e10323915b70540c1c2b965c312cc31af0e65713a511ae"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "fbba602a8f412efc45e10323915b70540c1c2b965c312cc31af0e65713a511ae"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "fbba602a8f412efc45e10323915b70540c1c2b965c312cc31af0e65713a511ae"
-    sha256 cellar: :any_skip_relocation, sonoma:        "3a933f6514e517a1c71c23a875c1429216d5df18d8427d32b37c2ba48a94e10e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "bb65a7ed8690f213b162628982d6caa00d267d63487ed81efbd075e257579cd8"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "4fb888b0a217b8138bc23c3ebd39507ad40aec243ac89b82b4866b197d88a9c1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "93cd0f730447d9356018fa4e4b6cf0abe1dc8d931d52d48f11addd3f5746e272"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "93cd0f730447d9356018fa4e4b6cf0abe1dc8d931d52d48f11addd3f5746e272"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "93cd0f730447d9356018fa4e4b6cf0abe1dc8d931d52d48f11addd3f5746e272"
+    sha256 cellar: :any_skip_relocation, sonoma:        "09108b20bd773a1d704fb95e8f7fe0893e85b0f6deb8702377fd8fb9b99fa8dd"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "7672523660dc589169c6ad60c564887c70c10496c0cd23506d8f4f0d794e1bf2"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "9b1a6b34ae765d3400b79898e4ebe05a01cc3eb4e94f10ea2f3716652ab231b3"
   end
 
   depends_on "go" => :build

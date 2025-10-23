@@ -1,17 +1,17 @@
 class Cliproxyapi < Formula
   desc "Wrap Gemini CLI, Codex, Claude Code, Qwen Code as an API service"
   homepage "https://github.com/router-for-me/CLIProxyAPI"
-  url "https://github.com/router-for-me/CLIProxyAPI/archive/refs/tags/v6.2.19.tar.gz"
-  sha256 "ef9856c0b5bed542a7cef57e9c0f88f6221717a3284fcb87157ae725aeb35115"
+  url "https://github.com/router-for-me/CLIProxyAPI/archive/refs/tags/v6.2.29.tar.gz"
+  sha256 "6248ecc5b4bc1ee898f045734aa7345371fea98b36410d878ef24cba8d5bd63c"
   license "MIT"
 
   bottle do
-    sha256                               arm64_tahoe:   "3ba306f903a114c737a5a2d0d5523aeeace00404b6ab911e4ad74aa0157d0f2e"
-    sha256                               arm64_sequoia: "3ba306f903a114c737a5a2d0d5523aeeace00404b6ab911e4ad74aa0157d0f2e"
-    sha256                               arm64_sonoma:  "3ba306f903a114c737a5a2d0d5523aeeace00404b6ab911e4ad74aa0157d0f2e"
-    sha256 cellar: :any_skip_relocation, sonoma:        "8a4d55f8f2fcbc798150dc10e60a126505e9502193690bb3ce38565f35c6a478"
-    sha256                               arm64_linux:   "77f9aab887b3b2405c8c1fbd69c87c23a5d4903db654353927e9460f3a5fd367"
-    sha256                               x86_64_linux:  "2445667e2c7af16ba59ebe2acd67963e70c348f1af2a5c33044cb25079c75f91"
+    sha256                               arm64_tahoe:   "28d60b1a3c99a8c6b70273704cce9b1d81ef30a9fef0c706225af8d323de74a8"
+    sha256                               arm64_sequoia: "28d60b1a3c99a8c6b70273704cce9b1d81ef30a9fef0c706225af8d323de74a8"
+    sha256                               arm64_sonoma:  "28d60b1a3c99a8c6b70273704cce9b1d81ef30a9fef0c706225af8d323de74a8"
+    sha256 cellar: :any_skip_relocation, sonoma:        "1f500997048ca1c617846928b0d353eba98bcf49b8ac676d21c0c73cfb04e081"
+    sha256                               arm64_linux:   "77615e561b1a1ca768d8a7f75cd289371cf62f780f227343973e547f405e1cd8"
+    sha256                               x86_64_linux:  "b53cd7de7d4bdeffdc75f94b6fc81a4d3fac2435dc0da870b47327da8ca1f60c"
   end
 
   depends_on "go" => :build

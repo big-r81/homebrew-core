@@ -1,17 +1,18 @@
 class PandocCrossref < Formula
   desc "Pandoc filter for numbering and cross-referencing"
   homepage "https://github.com/lierdakil/pandoc-crossref"
-  url "https://github.com/lierdakil/pandoc-crossref/archive/refs/tags/v0.3.22.tar.gz"
-  sha256 "a276ba571db8912debfc53fddae7cfd686f2c10c99755d55d433721fb3c4e021"
+  url "https://github.com/lierdakil/pandoc-crossref/archive/refs/tags/v0.3.22a.tar.gz"
+  version "0.3.22a"
+  sha256 "6957b4bdd121200ed61c2a3b466f192e4afce547677c4c7a5fdee3925d3daab0"
   license "GPL-2.0-or-later"
 
   bottle do
-    sha256 cellar: :any,                 arm64_tahoe:   "e39ec1dc93ef23c75de467419dc8b1faf172759b79a0c2279350a642eb16cb49"
-    sha256 cellar: :any,                 arm64_sequoia: "60062e41031d3d7b2decb97dbb79ae7257da92eaf472c81f6a62c450ca17b7ed"
-    sha256 cellar: :any,                 arm64_sonoma:  "8a87c6906c8249dcc419e8e2f0b1bea3356acd784d826537f92e5e749a43d9fb"
-    sha256 cellar: :any,                 sonoma:        "21010dd7dbb47940c40b6178651f7b2fe66297b7561bba69f69ac1a53042bc01"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "abf8440a1cde9dc51fec542c1fba82c8ffba024c7542c5e08e419e6f0ac7ca09"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "048ed82e6f34720b19a95d961431b386b55f7c8d08fbdfc0604a961a2f09dc83"
+    sha256 cellar: :any,                 arm64_tahoe:   "11535bcc07f67f87326e56e6297a5466a293d938a04ed8fdfee04bb80dc81f4e"
+    sha256 cellar: :any,                 arm64_sequoia: "eeb1d6938ea191bf8c04b943452ce1e22b1f16a30664192b0c14123ed6e752db"
+    sha256 cellar: :any,                 arm64_sonoma:  "dba3689a4a9b89fbc463f832c4e27ef6e7b5458dd52594a6d2e9e88aa85ca00c"
+    sha256 cellar: :any,                 sonoma:        "13f4ab0774b2a1303e3a291d2bee0fc127da64ee3abd92d08c4b0f8aee24626b"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "b4e457f88957411e313dd22bc9f0463dc56fa41319e19d483398bab8c76cb51e"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "99ebb2f98aa98cf57cae61abe327f2061ad5a3f2fc926b08f0fa6e2d7d714b9b"
   end
 
   depends_on "cabal-install" => :build

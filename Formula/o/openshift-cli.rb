@@ -1,9 +1,9 @@
 class OpenshiftCli < Formula
   desc "OpenShift command-line interface tools"
   homepage "https://www.openshift.com/"
-  url "https://mirror.openshift.com/pub/openshift-v4/clients/ocp/4.19.15/openshift-client-src.tar.gz"
+  url "https://mirror.openshift.com/pub/openshift-v4/clients/ocp/4.20.0/openshift-client-src.tar.gz"
   # This project employs synchronized versioning so the sha256 may not change on version bumps
-  sha256 "4c23bda233eaac582b812b9d4783be71f218de5124d673b4325377e8f325be2c"
+  sha256 "694c2ab5fabd4aeff2f7d3c137ce2dcc67d31a627ad4390b9f6ec848d82c5036"
   license "Apache-2.0"
   head "https://github.com/openshift/oc.git", shallow: false, branch: "main"
 
@@ -13,12 +13,12 @@ class OpenshiftCli < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "29881c35f39c90a045dcdf7e4c49545eb784f0f538a006527ecf5abe8a12ccb7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "8223012e6af6a2a24dbc041a1a9129adc370f0aa76c9aaab1fc8fc857be3405e"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "aa0ae81f814f84f0c3567cb21f0a48149f4ebc828be4a445a8de9ec691ea7ff3"
-    sha256 cellar: :any_skip_relocation, sonoma:        "b257c0e1235492697d4351cb79c6e5400e73bafdc91102d894f69f1ca2343650"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "cc78519149887d911b1ad7dc5d65d80ce0361ad99573bb5476cdba983e208358"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "76836df294f75a2c91544a6325fdda13bd25377166e2deca1c1f5718945231d5"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "9d8dfecadd9d2382d01a805482b5bd7400247fa1baaa23a074f52b6047bb5d0f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "b4270052e18e6ae7909f693f68bf159f177b09decd19b6c888af0732bcf33200"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "1087b847550bd2f6cd20791ca9f94846c6a85abcc6f3e8d61e80c9fa7c3be977"
+    sha256 cellar: :any_skip_relocation, sonoma:        "ea5706145a3ea66380c5023dcab4bcdfeb2ef6230b962b39e123739e9daf77b5"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "501771a17ed79caf29283c5f8ad4e76a8bcfe7dc8477cff71ea9ff9cc8196828"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "0adcb62a719dec16f1da8589cbbb476375006f11bcf68599b8cb77e22df8fd18"
   end
 
   depends_on "go" => :build

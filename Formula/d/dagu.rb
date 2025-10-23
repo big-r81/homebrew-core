@@ -1,18 +1,18 @@
 class Dagu < Formula
   desc "Lightweight and powerful workflow engine"
   homepage "https://dagu.cloud"
-  url "https://github.com/dagu-org/dagu/archive/refs/tags/v1.22.10.tar.gz"
-  sha256 "45a9594eedae2be43da7d6dacefe663d8effb073b7c4903de397b162e4287d99"
+  url "https://github.com/dagu-org/dagu/archive/refs/tags/v1.23.2.tar.gz"
+  sha256 "846abd9dd5b2f386ecd591eb47a6010154669db8c01bf341605657f1030a99e6"
   license "GPL-3.0-only"
   head "https://github.com/dagu-org/dagu.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "5ff6d599e0f270618bcf6b15d7f8cc15c6c7106954cd18e3ee0aea9e27aa7b4c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "71156519f69ca7bb6dbf4322a0d2908939bf626d8dfc51e6c6edbe154079bb44"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "f3822973d189aaace5a33622a8dd8e00333317f1cded1fca048627d0a4c94622"
-    sha256 cellar: :any_skip_relocation, sonoma:        "1dad03673330157f0553d2d9eed6133106c842c8ee69a5573d0033ece7053439"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "0b7ded102ae0f7655378a9cdbf0d6e8e302786faf5892f9d862ede01ac92a41e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "dcece8182364588b2c87591483e0262956d5d86fffb876d1723b864e2ed30f12"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "3d83ac790b6f3ff81a1dfc8db2e3af9e5642e3162b6a625871a7ab713c1c52e2"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "606e75d4312e123b0effb68f5ddf5c9fb5983da08d7cd2d2c46919df952d2270"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "4a022d7657e91c41c60b630cdac077074cd692d21f9894e46ac075c5b8c94c5d"
+    sha256 cellar: :any_skip_relocation, sonoma:        "6815297d6aec16e1db4cd5d800c8e909a386618728c2bc5b6c72625ee18aa588"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "30b2ddae82c0bc48f3ab26b312070d0befba956180b7163997901842b06e2f95"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "fcb4930fda8423ece7cecf260bcd2f7ea89304b77840ca983e050ad9d742c928"
   end
 
   depends_on "go" => :build

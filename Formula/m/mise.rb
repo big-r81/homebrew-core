@@ -1,8 +1,8 @@
 class Mise < Formula
   desc "Polyglot runtime manager (asdf rust clone)"
   homepage "https://mise.jdx.dev/"
-  url "https://github.com/jdx/mise/archive/refs/tags/v2025.10.10.tar.gz"
-  sha256 "86530bcf50f46377f1c954b4e919390e765cb2642c402bd847ba472fe42e856c"
+  url "https://github.com/jdx/mise/archive/refs/tags/v2025.10.15.tar.gz"
+  sha256 "153c8e391d700d6c4b95a2498ff4bd924935cd826d358fa08008097a355dd604"
   license "MIT"
   head "https://github.com/jdx/mise.git", branch: "main"
 
@@ -12,12 +12,12 @@ class Mise < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "1b3546b7843547b00409ea253013e78e713a120036885530b32ca570b17c30e6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "e19b581e6349f702cdf1307ec7e31fa2153c209c6c6e155fa634eb66f0259a17"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "ac968cacf88ea7a3b4813ab30c4d1fbbd5fc241233171db034da075a7b843958"
-    sha256 cellar: :any_skip_relocation, sonoma:        "f5f40c7b77f196f476d834b7e8a48cb384fdf923f47a105262998a80f26be3f1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "b472b79de00f9e46d2c962adc3c9708444bb65c5b59b0aee53ab48a9f2632ffa"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "cd6c0254e67e4f9b5265d2c405be13154ee9bb1f631b33ed6f7b3b43f04629b3"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "e06f594eb4ae26b1a7f98d4ec164e2fb5590bec2887dc18206159b6532c244eb"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "e1f7fc7e543cb18c445db783e21aad9222ac765038c94a5cb77f1b75f3ee4743"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "806d769d604a7572a9e7e62cc1bf839370b191071c445da016b740cc26156024"
+    sha256 cellar: :any_skip_relocation, sonoma:        "88c80381d81eebe3106cce5e05d4e6f86a4c483d42fe5b33f46a23c522305d7a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "89f6c661b944d6ce458b55469e06e2e079702a48d95fb1d15cfd64670296914e"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "e15982cb5614796da218784f6c585ae07c5f46aef150b081281f305dc2209e1d"
   end
 
   depends_on "cmake" => :build

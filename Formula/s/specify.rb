@@ -3,12 +3,12 @@ class Specify < Formula
 
   desc "Toolkit to help you get started with Spec-Driven Development"
   homepage "https://github.com/github/spec-kit"
-  url "https://github.com/github/spec-kit/archive/refs/tags/v0.0.69.tar.gz"
-  sha256 "db8e8d7e6dd953747765d3ac6c52c759b344eb78ed175a285bd27c339afa9a32"
+  url "https://github.com/github/spec-kit/archive/refs/tags/v0.0.78.tar.gz"
+  sha256 "5701bdb45e77fecae4c2a2654fa6be24f5d0f8d5fd448605424605da54f6c431"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, all: "483af51eee3aff4e47bdb949ac43a9444278c27d8befd9e2cd7e1cde1dbf6263"
+    sha256 cellar: :any_skip_relocation, all: "55b8f1d83407b01f651f487520cafaea5ee2a5fa06640b9453ea8e1025c5b1fb"
   end
 
   depends_on "certifi"
@@ -101,8 +101,8 @@ class Specify < Formula
   end
 
   resource "typer" do
-    url "https://files.pythonhosted.org/packages/21/ca/950278884e2ca20547ff3eb109478c6baf6b8cf219318e6bc4f666fad8e8/typer-0.19.2.tar.gz"
-    sha256 "9ad824308ded0ad06cc716434705f691d4ee0bfd0fb081839d2e426860e7fdca"
+    url "https://files.pythonhosted.org/packages/8f/28/7c85c8032b91dbe79725b6f17d2fffc595dff06a35c7a30a37bef73a1ab4/typer-0.20.0.tar.gz"
+    sha256 "1aaf6494031793e4876fb0bacfa6a912b551cf43c1e63c800df8b1a866720c37"
   end
 
   resource "typing-extensions" do

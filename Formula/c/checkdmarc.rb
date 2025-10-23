@@ -3,18 +3,18 @@ class Checkdmarc < Formula
 
   desc "Command-line parser for SPF and DMARC DNS records"
   homepage "https://domainaware.github.io/checkdmarc/"
-  url "https://files.pythonhosted.org/packages/98/ba/2aeff9bb95d3632662e21b6202b7a8f6a874c585501fa4fe4dc5ab881364/checkdmarc-5.12.7.tar.gz"
-  sha256 "517fe2f7e8936a4c7958720f6e11d85cd5f69e1439fd49b7eee192a56b2d83df"
+  url "https://files.pythonhosted.org/packages/ad/a5/62c1dd3bfa146ec32d55d222f998a8b6a8f96fbc3541e78080908d3fab25/checkdmarc-5.12.11.tar.gz"
+  sha256 "1779db5721061ce27f33cce977b21de54a295bff9eaa36cda106514a197b264e"
   license "Apache-2.0"
   head "https://github.com/domainaware/checkdmarc.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, all: "608ff1ac6126a672cd0e53a736123d9b4bd278f2c9e486af2c63052fa4ab3559"
+    sha256 cellar: :any_skip_relocation, all: "71810919b32728b04c24130f1aeb73876e63424fcc98252beda1b97bd6b113cd"
   end
 
-  depends_on "certifi"
-  depends_on "cryptography"
-  depends_on "python@3.13"
+  depends_on "certifi" => :no_linkage
+  depends_on "cryptography" => :no_linkage
+  depends_on "python@3.14"
 
   resource "charset-normalizer" do
     url "https://files.pythonhosted.org/packages/13/69/33ddede1939fdd074bce5434295f38fae7136463422fe4fd3e0e89b98062/charset_normalizer-3.4.4.tar.gz"
@@ -47,8 +47,8 @@ class Checkdmarc < Formula
   end
 
   resource "publicsuffixlist" do
-    url "https://files.pythonhosted.org/packages/55/a7/426b2efceb6ae66ec007d5deba81e618987eccfd1fcf4a143d4c48a7db4e/publicsuffixlist-1.0.2.20251015.tar.gz"
-    sha256 "4de8d0efc16d561fb3cdb5f13a1e8924a3bbdd86367280e9be50474c9cf70242"
+    url "https://files.pythonhosted.org/packages/b3/c8/601d71081116007acf54df35f8a149f1ff876cc8f84e7656a185c45f6212/publicsuffixlist-1.0.2.20251018.tar.gz"
+    sha256 "40320065ad2c96a351703a09ee93ae148ce7b6509f6c87cdae3bcf992ce761d2"
   end
 
   resource "pyleri" do

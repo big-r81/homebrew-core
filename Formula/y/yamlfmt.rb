@@ -1,18 +1,18 @@
 class Yamlfmt < Formula
   desc "Extensible command-line tool to format YAML files"
   homepage "https://github.com/google/yamlfmt"
-  url "https://github.com/google/yamlfmt/archive/refs/tags/v0.18.1.tar.gz"
-  sha256 "aec8d5cb8ca395ed60bddeb14d4a4076d5b46939a3a9cd6773eb1913d2d63a0e"
+  url "https://github.com/google/yamlfmt/archive/refs/tags/v0.20.0.tar.gz"
+  sha256 "de6bc4373ba46c520d936dd4b60395868ec17aba338b9fd849594c1f41b6c057"
   license "Apache-2.0"
   head "https://github.com/google/yamlfmt.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "3b2ced127a405d1f950d18f54dc4da8bf2d40fa8b67483d3c451460660a90770"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "3b2ced127a405d1f950d18f54dc4da8bf2d40fa8b67483d3c451460660a90770"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "3b2ced127a405d1f950d18f54dc4da8bf2d40fa8b67483d3c451460660a90770"
-    sha256 cellar: :any_skip_relocation, sonoma:        "1c1483a890a851178a2c1e8902c81063a66dfafc68e02b0a0be9e0d600958228"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "388231a58bac3b788b0b8367c657be959671f0d39ab68046323d04059a114c07"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "de478248b430d297c3178106c6518cab44691a0340af35cc5bb177df48986de9"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "b14f51773eedb24ea8e469fb629ae71b1a48a7f8028a9c988281d9181ef80380"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "b14f51773eedb24ea8e469fb629ae71b1a48a7f8028a9c988281d9181ef80380"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "b14f51773eedb24ea8e469fb629ae71b1a48a7f8028a9c988281d9181ef80380"
+    sha256 cellar: :any_skip_relocation, sonoma:        "49184c42f7a6694749b9598719c4a00f71b7f5243c4745ef804cbad35b2be2c5"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "501eedb3398b4e7ea7214a70263e9ead25141ba7fe26d52ca3a9be7a7eb84a67"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "f07ba36a80227cbe3998f89efd76308bd3415873b491151f40d96483d9243f24"
   end
 
   depends_on "go" => :build

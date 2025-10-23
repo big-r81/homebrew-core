@@ -1,9 +1,9 @@
 class Mac < Formula
   desc "Monkey's Audio lossless codec"
   homepage "https://www.monkeysaudio.com"
-  url "https://monkeysaudio.com/files/MAC_1162_SDK.zip"
-  version "11.62"
-  sha256 "9945408555424f1f81d69d8bba46f191331219c144b7576158f1e4d9cff67024"
+  url "https://monkeysaudio.com/files/MAC_1165_SDK.zip"
+  version "11.65"
+  sha256 "676b251dae4f7d23b1ce7e9b98990ab7bcf33bcfba14b0c8435ca1b32ba67c1a"
   license "BSD-3-Clause"
 
   livecheck do
@@ -14,12 +14,12 @@ class Mac < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    sha256 cellar: :any,                 arm64_tahoe:   "dcc21cc1277f4ce38bdc958331a54f71de921381fc9beb76a59be597c781fc5f"
-    sha256 cellar: :any,                 arm64_sequoia: "b4f1e3740df9f30f3d76a6634dc6a6ee91c31e4a46cb7bd2a904aeae247885ad"
-    sha256 cellar: :any,                 arm64_sonoma:  "d3464c419b401fd13a42983d195ddf29215ecec55021535667fbf90545f42061"
-    sha256 cellar: :any,                 sonoma:        "d47747facee14c7e618527758b642e454ddd2f5c1c3af2a3fc868c3f33916ebb"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "830777669b7a5deeaee6f61a29ce302aaded59796bc2dc166359afeadc1e276e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "6b64f1a323786fcf4a8970ed4730c6a2da09cea8e0bfac67996fc87f428426ba"
+    sha256 cellar: :any,                 arm64_tahoe:   "e087cd3c3eb3659abdcf8a1b50b298d1db1ad6b41b7c7c4e8528951a9327bd50"
+    sha256 cellar: :any,                 arm64_sequoia: "165972bee32810fd75059bd9ba1d40ab4d1acb2d2c136c147d4f1c7598901d1d"
+    sha256 cellar: :any,                 arm64_sonoma:  "6d409e4aba61aeeca9af413c3f17abb26b9cc8bbb50dd8ffb4b80bc63f1ff78e"
+    sha256 cellar: :any,                 sonoma:        "d689c2e6385b9d1930f71f6a1a0732f98abb427ae6d16b51b0c5205e9d36b096"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "bacddd7e38b05e41d49fc4543db1dd28b62fd4dac13ea4ec5653c3547eec7223"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "8a70e0e87c80a47f786fd5d1e3be4d674f4828d12da45a4a2a48392597a8f197"
   end
 
   depends_on "cmake" => :build

@@ -3,28 +3,28 @@ class OciCli < Formula
 
   desc "Oracle Cloud Infrastructure CLI"
   homepage "https://docs.cloud.oracle.com/iaas/Content/API/Concepts/cliconcepts.htm"
-  url "https://files.pythonhosted.org/packages/c8/d4/a9275986c2a7e2e483b0b91709f08673b1570b1f8be49d94837ccb609062/oci_cli-3.68.0.tar.gz"
-  sha256 "1e65d0907d10ee1ab6d1f36cb9308bbb503aea10dac4813f1bdcccfe2adba13f"
+  url "https://files.pythonhosted.org/packages/ea/4c/667c50e763f4e5803993e09fe0d2b973d5a9bb3b0f36a45b35ce89eadc96/oci_cli-3.68.1.tar.gz"
+  sha256 "f32fb1f55e40d1e42d7a6abbd8ab9de8491bb5c7271188901e1a973716c77dad"
   license any_of: ["UPL-1.0", "Apache-2.0"]
   head "https://github.com/oracle/oci-cli.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any,                 arm64_tahoe:   "1dfcd94ab54632ba9611da4669a15d8bc251c65e750e2ae0224fbb39c1a1b7fe"
-    sha256 cellar: :any,                 arm64_sequoia: "23557df2bf74bc068e46580faa128c5a7d4a2c3a0ce8b0aa55e927b0c8cb1b98"
-    sha256 cellar: :any,                 arm64_sonoma:  "4d3229e9ffa6efedb9876747842222a9f4c29124e8f2d4d6427b42695dd75a9c"
-    sha256 cellar: :any,                 sonoma:        "08e6f35faa38ce379caa9f0bdcf9e4fe8d925da76becdcb02c1f886f12c3eb45"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "7fb0d87ffd0f9112fe45ca8f63eedc7dd04d8fb4c771d92e2a0a27f20708c635"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "372e5ff9daffc5484f1196591028fa24b4efd81bf17f7c6e0510d8008235ab73"
+    sha256 cellar: :any,                 arm64_tahoe:   "a620160e27689ee9eb0e975b53cff7b4115f965eea938250619becfa0ba4ae93"
+    sha256 cellar: :any,                 arm64_sequoia: "f2bfefc7ab13c3e3476566e29605fba0733f9fea214c3bfb900b4ee6469e13c7"
+    sha256 cellar: :any,                 arm64_sonoma:  "02eced49e4eb32e8581b580c6753807f4e9b7b542f8d856addf5424b76532d87"
+    sha256 cellar: :any,                 sonoma:        "73194fb72d5b79b87301aa0483d4dc40c6000b12f7f77066b9b2833bc98dd4b4"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "abd61ede8123ed96e2d1e37a4cd595daa2275715fcd8d96f8a15fc324df95680"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "ac4c9faad41486baa6bd1bb57409736d4db3c6609dec921a7e1b17bd47fa1f1a"
   end
 
   depends_on "certifi"
   depends_on "cryptography"
   depends_on "libyaml"
-  depends_on "python@3.13"
+  depends_on "python@3.14"
 
   resource "arrow" do
-    url "https://files.pythonhosted.org/packages/2e/00/0f6e8fcdb23ea632c866620cc872729ff43ed91d284c866b515c6342b173/arrow-1.3.0.tar.gz"
-    sha256 "d4540617648cb5f895730f1ad8c82a65f2dad0166f57b75f3ca54759c4d67a85"
+    url "https://files.pythonhosted.org/packages/b9/33/032cdc44182491aa708d06a68b62434140d8c50820a087fac7af37703357/arrow-1.4.0.tar.gz"
+    sha256 "ed0cc050e98001b8779e84d461b0098c4ac597e88704a655582b21d116e526d7"
   end
 
   resource "circuitbreaker" do
@@ -43,8 +43,8 @@ class OciCli < Formula
   end
 
   resource "oci" do
-    url "https://files.pythonhosted.org/packages/0b/a2/0295ef211f8687b85505fb79ab3833ba8d56bb7aaaf2c0568ab289d2edec/oci-2.161.0.tar.gz"
-    sha256 "1322069822babf472feba130da131bce114e9070f95f7c5bf96d034520470c7e"
+    url "https://files.pythonhosted.org/packages/81/71/43169e5f9b1a63a355ec31281466688bf24d717eecc5fed234c1fba2a51d/oci-2.161.1.tar.gz"
+    sha256 "e040ef83ad9497351fe9f49a22f22fe8ffcae18abb7685f080a7444a98f6e680"
   end
 
   resource "prompt-toolkit" do
@@ -72,6 +72,11 @@ class OciCli < Formula
     sha256 "d584d9ec91ad65861cc08d42e834324ef890a082e591037abe114850ff7bbc3e"
   end
 
+  resource "setuptools" do
+    url "https://files.pythonhosted.org/packages/18/5d/3bf57dcd21979b887f014ea83c24ae194cfcd12b9e0fda66b957c69d1fca/setuptools-80.9.0.tar.gz"
+    sha256 "f36b47402ecde768dbfafc46e8e4207b4360c654f1f3bb84475f0a28628fb19c"
+  end
+
   resource "six" do
     url "https://files.pythonhosted.org/packages/94/e7/b2c673351809dca68a0e064b6af791aa332cf192da575fd474ed7d6f16a2/six-1.17.0.tar.gz"
     sha256 "ff70335d468e7eb6ec65b95b99d3a2836546063f63acc5171de367e834932a81"
@@ -82,9 +87,9 @@ class OciCli < Formula
     sha256 "ba6eca5cb5ba02bba4c9f4f985af80c54ec3dccf94cfcd190154386255e47543"
   end
 
-  resource "types-python-dateutil" do
-    url "https://files.pythonhosted.org/packages/0c/0a/775f8551665992204c756be326f3575abba58c4a3a52eef9909ef4536428/types_python_dateutil-2.9.0.20250822.tar.gz"
-    sha256 "84c92c34bd8e68b117bff742bc00b692a1e8531262d4507b33afcc9f7716cd53"
+  resource "tzdata" do
+    url "https://files.pythonhosted.org/packages/95/32/1a225d6164441be760d75c2c42e2780dc0873fe382da3e98a2e1e48361e5/tzdata-2025.2.tar.gz"
+    sha256 "b60a638fcc0daffadf82fe0f57e53d06bdec2f36c4df66280ae79bce6bd6f2b9"
   end
 
   resource "wcwidth" do
@@ -100,7 +105,7 @@ class OciCli < Formula
     resource("terminaltables").stage do
       inreplace "pyproject.toml", 'requires = ["poetry>=0.12"]', 'requires = ["poetry-core>=1.0"]'
       inreplace "pyproject.toml", 'build-backend = "poetry.masonry.api"', 'build-backend = "poetry.core.masonry.api"'
-      venv.pip_install_and_link Pathname.pwd
+      venv.pip_install Pathname.pwd
     end
 
     # TODO: remove `shells` argument to include `bash` completions with click 8.1.7+
@@ -109,8 +114,7 @@ class OciCli < Formula
   end
 
   test do
-    version_out = shell_output("#{bin}/oci --version")
-    assert_match version.to_s, version_out
+    assert_match version.to_s, shell_output("#{bin}/oci --version")
 
     assert_match "Usage: oci [OPTIONS] COMMAND [ARGS]", shell_output("#{bin}/oci --help")
     assert_match "Could not find config file", shell_output("#{bin}/oci session validate 2>&1", 1)

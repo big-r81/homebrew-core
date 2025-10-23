@@ -1,20 +1,18 @@
 class Kargo < Formula
   desc "Multi-Stage GitOps Continuous Promotion"
   homepage "https://kargo.io/"
-  url "https://github.com/akuity/kargo/archive/refs/tags/v1.7.5.tar.gz"
-  sha256 "5f7c61032ee59f48fe2013df780c7cb1e5e80ba70c1c496402939ee573536660"
+  url "https://github.com/akuity/kargo/archive/refs/tags/v1.8.0.tar.gz"
+  sha256 "a58cef47947b7bc9cb43b4cecb5b0753329608b2be99035b82d551f98a94dcb4"
   license "Apache-2.0"
   head "https://github.com/akuity/kargo.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "70416bbadff626f1820c46c089228424ec732b8202daa4a498ed807bf0290a4f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "6b5c969480127363102cf05414691b6f445aee3e60b72918dfbc0657ba72260d"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "579c4fb4b28f3f7f5dbd60e9a5d30937712efd1f762b1fbb8fd254452fb79df7"
-    sha256 cellar: :any_skip_relocation, arm64_ventura: "e29be057f05fca37e93af3c08dda24c7c083b695474352a8f3882510ec69b4fd"
-    sha256 cellar: :any_skip_relocation, sonoma:        "233d57370efce1b75fe2683fcb398959e6cd7bb0a3e6ab26167d6e2c8ae03095"
-    sha256 cellar: :any_skip_relocation, ventura:       "1f6c3dd39696c5159e5449154f3cd4a733950382db36f718651d07d5345f4eb3"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "c83edbfc1cb07c06de1eebeda0a51289364648673ac41e020ede7818237fe7b0"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "e8a3afa6de215053eb6338a1673096cb9648614a1bdf5dc6670513d988b7226b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "fe5992044a9b9b226fd7f45ccd741c849d07ffdfe504fd476c4dd4f53eaba3ed"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "4157a2bf92a291719812a643caa3aa65bed360775d88f4e659ea49f684201cd9"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "919e45a41cd32d1dc111e65719ae181fd168de4b3c87cc1e6e1f80ee9baf9e2f"
+    sha256 cellar: :any_skip_relocation, sonoma:        "0afe39aef14ac752467a363e588aade3c811e7b415fd1310ec25604d65c6e92d"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "addccfbfa452a88e6eb6fb175de5ef6f2fa377bdc9507161309cde95299426f3"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "60b17ddfd7ed4a50a42b1b18685dac50dd7c14db6d3e3833d72f9ca4e4de277b"
   end
 
   depends_on "go" => :build
